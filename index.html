@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidadania Digital & IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Cidadania Digital <span>& IA</span></h1>
+            <p>Navegando pelo futuro da tecnologia com ética e responsabilidade.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Seção de Pilares -->
+        <section class="pilares">
+            <div class="card" onclick="mostrarDetalhes('etica')">
+                <div class="icon">⚖️</div>
+                <h3>Ética na IA</h3>
+                <p>Algoritmos transparentes e combate aos vieses discriminatórios.</p>
+            </div>
+            <div class="card" onclick="mostrarDetalhes('privacidade')">
+                <div class="icon">🔒</div>
+                <h3>Privacidade de Dados</h3>
+                <p>O controle sobre suas informações na era do aprendizado de máquina.</p>
+            </div>
+            <div class="card" onclick="mostrarDetalhes('fato')">
+                <div class="icon">🔍</div>
+                <h3>Combate à Desinformação</h3>
+                <p>Como identificar Deepfakes e notícias falsas geradas por IA.</p>
+            </div>
+        </section>
+
+        <!-- Painel de Informação Dinâmica -->
+        <section id="painel-info" class="painel escondido">
+            <h4 id="painel-titulo"></h4>
+            <p id="painel-texto"></p>
+            <button onclick="fecharPainel()">Fechar</button>
+        </section>
+
+        <!-- Seção do Quiz Interativo -->
+        <section class="quiz-container">
+            <h2>Teste seu Conhecimento</h2>
+            <p>Você é um bom cidadão digital na era da IA?</p>
+            <div id="questoes-quiz">
+                <p id="pergunta">Carregando pergunta...</p>
+                <div class="botoes-quiz">
+                    <button onclick="verificarResposta(true)">Verdadeiro</button>
+                    <button onclick="verificarResposta(false)">Falso</button>
+                </div>
+            </div>
+            <p id="resultado-quiz"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Consciência Tecnológica e Cidadania Ativa.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
